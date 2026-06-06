@@ -1,4 +1,4 @@
-# 🕌 Absen Sholat IRMA
+# Absen Sholat IRMA
 Sistem Manajemen Absensi Sholat Berbasis Lokasi (Geofencing) untuk lingkungan sekolah. Aplikasi ini dirancang untuk mendigitalisasi proses absensi sholat, meningkatkan akurasi data, dan memudahkan petugas/admin dalam memantau kehadiran siswa secara real-time.
 
 ![PHP](https://img.shields.io/badge/PHP-8.1%2B-blue?logo=php)
