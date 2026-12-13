@@ -1,0 +1,12 @@
+vendor/
+.env
+.env.*
+uploads/*
+!uploads/.gitkeep
+!uploads/foto_profil/
+uploads/foto_profil/*
+!uploads/foto_profil/.htaccess
+!uploads/foto_profil/.gitkeep
+*.log
+.DS_Store
+Thumbs.db
